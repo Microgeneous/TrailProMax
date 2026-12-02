@@ -1,14 +1,14 @@
 {
-	"geode": "5.8.1",
+	"geode": "6.0.0",
 	"gd": {
-		"win": "2.2081",
-		"mac": "2.2081",
-		"ios": "2.2081",
-		"android": "2.2081"
+		"win": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091",
+		"android": "2.2091"
 	},
 	"id": "erymanthus.trail_pro_max",
-	"name": "Trail Pro Max Air Ultra SE XS XR mini 17e",
-	"version": "v1.0.4",
+	"name": "Trail Pro Max Air Ultra SE XS XR mini 17e Duo",
+	"version": "v1.0.5",
 	"developer": "Erymanthus",
 	"description": "Customize trails and particles per gamemode individually!",
 	"resources": {

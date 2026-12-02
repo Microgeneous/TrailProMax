@@ -21,7 +21,7 @@ $on_game(ModsLoaded) {
 class $modify(MyPauseLayer, PauseLayer) {
 	void customSetup() {
 		PauseLayer::customSetup();
-		CCNode* menu = getChildByID("right-button-menu");
+		CCNode* menu = getChildByIDRecursive("right-button-menu");
 		if (!menu) return;
 
 		auto iconSpr = CCSprite::create("button-icon.png"_spr);
